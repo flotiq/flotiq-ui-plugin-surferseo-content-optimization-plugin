@@ -23,6 +23,6 @@
   "dependencies": {
     "chalk": "^6.0.1",
     "esbuild-plugin-copy": "^2.1.1",
-    "i18next": "^24.2.3"
+    "i18next": "^27.2.12"
   }
 }
