@@ -780,10 +780,10 @@ hookified@^3.0.4, hookified@^3.1.0, hookified@^3.3.0:
   resolved "https://registry.yarnpkg.com/hookified/-/hookified-3.3.1.tgz#cf80b19b593f0fed2ac58abe3da001fcff55160c"
   integrity sha512-ORUEDMQ9CkwDKKg4hAwMiCQ4famgD9kSsVzpfsDlyviBRWJ1As3M9yaJvpIH702Ru7MJGFnOLeabeHKxwqE/5A==
 
-i18next@^27.2.12:
-  version "27.2.12"
-  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.12.tgz#fa8dd010c6e4a92a6254de1f316d77694a354683"
-  integrity sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==
+i18next@^27.2.17:
+  version "27.2.17"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.17.tgz#30ab11c19cc73fa51ae3db540966a8cd0f5de960"
+  integrity sha512-VZAEDI25uGsPVmOAeYk8a29XSGmTrJEP83ajqUNXWO301xSAV7/tWMcobE3nkPnI74dZtyo+f7qBLxHCQJYF1w==
 
 ignore@^5.2.0:
   version "5.3.2"
