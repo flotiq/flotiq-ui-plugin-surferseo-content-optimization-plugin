@@ -15,7 +15,7 @@
     "esbuild-plugin-inline-import": "^1.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "postcss": "^8.5.31",
     "postcss-url": "^10.1.4",
     "prettier": "^3.9.10"
